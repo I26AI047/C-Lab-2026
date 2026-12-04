@@ -1,22 +1,25 @@
-#include<stdio.h>
-int fib(int n)
+#include <stdio.h>
+
+void fibonacci(int n)
 {
-	int t1 = 0, t2 = 1, nt, i;
-	printf("First %d Fibonacci Terms: ", n);
-	for(i=1; i<=n; i++)
-	{
-		nt = t1 + t2;
-		t2 = t1;
-		printf("%d\t", t2);
-		t1 = nt;
-	}
+    int i, a = 0, b = 1, c;
+    for (i = 1; i <= n; i++)
+    {
+        printf("%d ", a);
+        c = a + b;
+        a = b;
+        b = c;
+    }
+    printf("\n");
 }
+
 int main()
 {
-	int n;
-	printf("Enter Limit: ");
-	scanf("%d", &n);
-	fib(n);
-
-return 0;
+    printf("First 5 terms: ");
+    fibonacci(5);
+    printf("First 10 terms: ");
+    fibonacci(10);
+    printf("First 15 terms: ");
+    fibonacci(15);
+    return 0;
 }

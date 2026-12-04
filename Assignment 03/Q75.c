@@ -1,30 +1,18 @@
 #include <stdio.h>
 
-int main(){
-char s1[100];
-char s2[100];
-
-printf("Enter the string 1:\n");
-scanf("%s",s1);
-
-printf("Enter the string 2:\n");
-scanf("%s",s2);
-
-int i = 0,j=0;
-
-while(s1[i]!='\0' && s2[j]!='\0'){
-     
-    if(s1[i]=s2[j]){
-        
-        printf("The strings are identical");
+int main()
+{
+    char s1[100], s2[100];
+    int i = 0;
+    printf("Enter first string: ");
+    scanf(" %[^\n]", s1);
+    printf("Enter second string: ");
+    scanf(" %[^\n]", s2);
+    while (s1[i] != '\0' && s2[i] != '\0' && s1[i] == s2[i])
         i++;
-     j++;
-       
-
-    }
-    
-    
-}
-
-return 0;
+    if (s1[i] == s2[i])
+        printf("Strings are equal\n");
+    else
+        printf("Strings are not equal\n");
+    return 0;
 }
